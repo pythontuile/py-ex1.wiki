@@ -10,16 +10,38 @@ D'autres languages (c, java ...) nécessitent un étape de compilation qui fabri
 
 impérative = programmation avec une succession d'instructions (if, for, ...), il existe d'autre façon de programmer (fonctionnelle, logique), un majorité de languages (p/ex javascript, c, c++ ...) utilisent ce paradigme
 
+voir p/ex https://www.w3schools.com/python/
+
+L'environnement IDE de dev. de base s'appelle IDLE on le trouve ici 
+
 _Structure de pgm python_
 
 ```python
 #importation (si nécessaire) de librairies additionnelles (sympy, numpy, tk ...)
 import nom_librairie as *
-#Déclaration de variables (le fameux typage) si on veut manipuler des variables - on doit les déclarer avec leur type
-String var_texte
-int var_entier
+#Déclaration de variables (le fameux typage), qui est dynamique c'est le = qqchose qui détermine le type et on doit caster (int(var), float(var), str(var) pour changer le type... 
+var_texte = "texte"
+var_entier = 9
+var_reel =  0.009
+var_sequence = range(7)
+var_liste = ["apple", "banana", "cherry"]
+var_binaire = true
+#bloc de traitement (calcul, test if, boucle for ...)
+for i in range(9)
+   #sous-bloc (avec tab)
+   for j>0 and j<8
+      #sous-bloc ...
+      if j==6:
+         #sous-bloc
+         var_liste[j] = ...
 
 ```
+_Fonction d'interaction en mode texte_
+
+Pour l'interaction minimale avec l'utilisateur via la console texte, on a
+
+input et print
+
 
 
 **2. Affichage de graphique**
