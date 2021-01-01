@@ -19,6 +19,7 @@ _Structure de pgm python_
 ```python
 #importation (si nécessaire) de librairies additionnelles (sympy, numpy, tk ...)
 import nom_librairie as *
+
 #Déclaration de variables (le fameux typage), qui est dynamique c'est le = qqchose qui détermine le type et 
 #on doit caster (int(var), float(var), str(var) pour changer le type... 
 var_texte = "texte"
@@ -27,6 +28,7 @@ var_reel =  0.009
 var_sequence = range(7)
 var_liste = ["apple", "banana", "cherry"]
 var_binaire = true
+
 #bloc de traitement (calcul, test if, boucle for ...)
 for i in range(9)
    #sous-bloc (avec tab)
@@ -135,6 +137,14 @@ plt.show()
 
 **3. Serveur http**
 
+Alors, il est possible d'utiliser un programme python comme serveur http.
+
+Que cela veut-il dire ...
+
+Quand on va sur une adresse http://instagram.com p/ex. en fait le navigateur envoie une requête dans le protocole http, au serveur instagram.com. 
+
+Le protocole est une séquence de mot-clé et d'information 
+
 ```python
 #librairies http
 from http.server import BaseHTTPRequestHandler, HTTPServer
@@ -144,18 +154,18 @@ import time
 hostName = "localhost"
 serverPort = 8080
 
-#classe (regroupement de fonctions) du serveur web 
+#classe (regroupement de fonctions) du serveur web basée sur BaseHTTPRequestHandler
 class MyServer(BaseHTTPRequestHandler):
-    #quand on fait  http://localhost:8080?p=test, lance une page affichée dans le navigateur - en html 
-    #
+    #quand on fait  http://localhost:8080?p=test, répond par une page html affichable dans le navigateur 
+    #self = serveur web (moi-même de la classe instanciée) , utf-8 = encodage html, 
+    #write = print dans la réponse web
     def do_GET(self):
         self.send_response(200)
         self.send_header("Content-type", "text/html")
         self.end_headers()
-        self.wfile.write(bytes("<html><head><title>https://pythonbasics.org</title></head>", "utf-8"))
-        self.wfile.write(bytes("<p>Request: %s</p>" % self.path, "utf-8"))
-        self.wfile.write(bytes("<body>", "utf-8"))
-        self.wfile.write(bytes("<p>This is an example web server.</p>", "utf-8"))
+        self.wfile.write(bytes("<html><head><title>Test webserver python</title></head>", "utf-8"))
+        self.wfile.write(bytes("<p>Requete : %s</p>" % self.path, "utf-8"))
+        self.wfile.write(bytes("<body> Salut mon gars ...", "utf-8"))
         self.wfile.write(bytes("</body></html>", "utf-8"))
 
 if __name__ == "__main__":        
