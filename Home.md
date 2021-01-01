@@ -19,7 +19,8 @@ _Structure de pgm python_
 ```python
 #importation (si nécessaire) de librairies additionnelles (sympy, numpy, tk ...)
 import nom_librairie as *
-#Déclaration de variables (le fameux typage), qui est dynamique c'est le = qqchose qui détermine le type et on doit caster (int(var), float(var), str(var) pour changer le type... 
+#Déclaration de variables (le fameux typage), qui est dynamique c'est le = qqchose qui détermine le type et 
+#on doit caster (int(var), float(var), str(var) pour changer le type... 
 var_texte = "texte"
 var_entier = 9
 var_reel =  0.009
@@ -36,6 +37,14 @@ for i in range(9)
          var_liste[j] = ...
 
 ```
+
+Donc il faut noter que en python, c'est un particularité, les sous-blocs d'exécution sous indiqué avec des tabulateurs.
+
+bloc A
+<tab>bloc B est sous-bloc de A
+<tab><tab>bloc C est sous-bloc de B
+
+ 
 _Fonction d'interaction en mode texte_
 
 Pour l'interaction minimale avec l'utilisateur via la console texte, on a
