@@ -91,6 +91,32 @@ txt = "The price is {} dollars"
 print(txt.format(price))
 ```
 
+_Fonctions_
+
+
+```python
+#Sans valeur de retour
+
+def my_function(food):
+  for x in food:
+    print(x)
+
+fruits = ["apple", "banana", "cherry"]
+
+my_function(fruits)
+
+#Avec valeur de retour
+
+def my_function(x):
+  return 5 * x
+
+print(my_function(3))
+print(my_function(5))
+print(my_function(9)) 
+```
+
+
+
 
 **2. Affichage de graphique**
 ```python
@@ -98,7 +124,7 @@ print(txt.format(price))
 import matplotlib.pyplot as plt
 #Là on met un tableau de valeur [..]
 plt.plot([1, 2, 3, 4])
-#Là on nome l'axe y
+#Là on nomme l'axe y
 plt.ylabel('some numbers')
 #et on affiche ...
 plt.show()
