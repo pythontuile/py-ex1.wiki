@@ -47,10 +47,20 @@ bloc A
 
 ```
 
-_Boucles_
+_Boucles et test_
 
 
 ```python
+a = 200
+b = 33
+if b > a:
+  print("b is greater than a")
+elif a == b:
+  print("a and b are equal")
+else:
+  print("a is greater than b")
+
+
 i = 1
 while i < 6:
   print(i)
@@ -72,6 +82,14 @@ Pour l'interaction minimale avec l'utilisateur via la console texte, on a
 
 input et print
 
+```python
+username = input("Enter username:")
+print("Username is: " + username)
+
+price = 49
+txt = "The price is {} dollars"
+print(txt.format(price))
+```
 
 
 **2. Affichage de graphique**
