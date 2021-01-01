@@ -2,7 +2,7 @@
 
 **1. Bases python**
 
-Python (prononcé en anglais /ˈpaɪ.θɑn/3) est un langage de programmation interprété, multiplateformes. Il favorise la programmation impérative structurée, fonctionnelle et orientée objet. Il est doté d'un typage dynamique fort, d'une gestion automatique de la mémoire par ramasse-miettes et d'un système de gestion d'exceptions.
+Python (prononcé en anglais /ˈpaɪ.θɑn/3) est un langage de programmation interprété, multiplateformes (mac,pc,linux ...). Il favorise la programmation impérative structurée, fonctionnelle et orientée objet. Il est doté d'un typage dynamique fort, d'une gestion automatique de la mémoire par ramasse-miettes et d'un système de gestion d'exceptions.
 
 interprété = le programme python se charge de convertir le code python en instructions exécutables à la volée. comme php, javascript, perl, vbs ...
 
@@ -15,7 +15,7 @@ _Structure de pgm python_
 ```python
 #importation (si nécessaire) de librairies additionnelles (sympy, numpy, tk ...)
 import nom_librairie as *
-#Déclaration de variables 
+#Déclaration de variables (le fameux typage) si on veut manipuler des variables - on doit les déclarer avec leur type
 String var_texte
 int var_entier
 
