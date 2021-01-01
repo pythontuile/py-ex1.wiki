@@ -141,17 +141,15 @@ Plus compliqué, avec une fonction (ici une parabole)
 import numpy as np
 import matplotlib.pyplot as plt
 
-x = np.linspace(0, 3, 100)
 g = 9.81
-m = 100
 vx = 10
-vy = 10
-dt = 0.01  
-t = 0
+vy = 100
 
-x = vx*t
-y = -0.5*g*t*t + vy*t
-line, = plt.plot(x, y)
+t = np.arange(0, 20, 1)
+x, y = vx*t,  vy*t - 0.5*g*t*t
+
+plt.plot(x, y, label='Courbe balistique')
+plt.legend()
            
 plt.show()
 ```
