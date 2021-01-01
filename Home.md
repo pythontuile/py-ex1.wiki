@@ -191,7 +191,7 @@ Que cela veut-il dire ...
 
 Quand on va sur une adresse http://instagram.com p/ex. en fait le navigateur envoie une requête dans le protocole http, au serveur instagram.com. 
 
-Le protocole est une séquence de mot-clé /GET /POST HEADER ... et d'informations spécifiques, du navigateur vers le serveur (requète) et du serveur au navigateur (réponse).
+Le protocole est une séquence de mot-clé /GET /POST HEADER ... et d'informations spécifiques, du navigateur vers le serveur (requête) et du serveur au navigateur (réponse).
 
 
 ```python
