@@ -40,10 +40,31 @@ for i in range(9)
 
 Donc il faut noter que en python, c'est un particularité, les sous-blocs d'exécution sous indiqué avec des tabulateurs.
 
+```
 bloc A
 <tab>bloc B est sous-bloc de A
 <tab><tab>bloc C est sous-bloc de B
 
+```
+
+_Boucles_
+
+
+```python
+i = 1
+while i < 6:
+  print(i)
+  if i == 3:
+    break
+  i += 1
+
+
+fruits = ["apple", "banana", "cherry"]
+for x in fruits:
+  if x == "banana":
+    break
+  print(x)
+```
  
 _Fonction d'interaction en mode texte_
 
