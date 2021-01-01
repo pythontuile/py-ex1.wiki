@@ -182,6 +182,30 @@ plt.show()
 
 **2. Librairie TK**
 
+```python
+# import de la librairie, création de la fenêtre
+import tkinter as tk
+
+window = tk.Tk()
+
+frame = tk.Frame(master=window, width=150, height=150)
+frame.pack()
+
+#élément de type texte
+label1 = tk.Label(master=frame, text="I'm at (0, 0)", bg="red")
+label1.place(x=0, y=0)
+
+#élément bouton avec la fonction appelée reliée au bouton par .bind
+def handle_click(event):
+    print("The button was clicked!")
+
+button = tk.Button(text="Click me!")
+button.bind("<Button-1>", handle_click)
+
+# à la fin boucle d'événement (mainloop) = un click de souris c'est un événement
+window.mainloop()
+
+```
 
 **3. Serveur http**
 
