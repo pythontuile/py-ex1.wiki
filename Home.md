@@ -121,6 +121,9 @@ print(my_function(9))
 
 
 **2. Affichage de graphique**
+
+Tout simple 
+
 ```python
 #librairie pour tracer des diagrammes - on la nomme ici plt
 import matplotlib.pyplot as plt
@@ -131,6 +134,36 @@ plt.ylabel('some numbers')
 #et on affiche ...
 plt.show()
 ```
+
+Plus compliqué, avec une fonction 
+
+```python
+```
+
+Plus compliqué, avec une fonction et une animation
+
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(0, 3, 100)
+k = 2*np.pi
+w = 2*np.pi
+dt = 0.01  
+
+#pour l'animation on fait i x le dessin du la fonction en variant le paramètre t
+t = 0
+for i in range(50):
+    y = np.cos(k*x - w*t)
+    if i == 0:
+        line, = plt.plot(x, y)
+    else:
+        line.set_ydata(y)
+    plt.pause(0.01) # pause avec duree en secondes
+    t = t + dt
+    
+plt.show()
 
 **2. Librairie TK**
 
