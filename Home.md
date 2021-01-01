@@ -210,13 +210,32 @@ window.mainloop()
 Utilisation du canevas graphique = zone avec de objets graphique (rect. cercle. ligne)
 
 ```python
-from tkinter import *
+import tkinter as tk
 
-#  tkinter event
-root = Tk()
+root = tk.Tk()
+root.title("drawing lines")
 
-#  Canvas object to display squares
-canvas = Canvas(root, width=800, height=500)
+# create the drawing canvas
+canvas = tk.Canvas(root, width=450, height=450, bg='white')
+canvas.pack()
+
+# draw horizontal lines
+x1 = 0
+x2 = 450
+for k in range(0, 500, 10):
+    y1 = k
+    y2 = k
+    canvas.create_line(x1, y1, x2, y2)
+
+# draw vertical lines
+y1 = 0
+y2 = 450
+for k in range(0, 500, 10):
+    x1 = k
+    x2 = k
+    canvas.create_line(x1, y1, x2, y2)
+
+root.mainloop()
 
 ```
 
