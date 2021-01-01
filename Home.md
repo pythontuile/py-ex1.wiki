@@ -135,9 +135,25 @@ plt.ylabel('some numbers')
 plt.show()
 ```
 
-Plus compliqué, avec une fonction 
+Plus compliqué, avec une fonction (ici une parabole)
 
 ```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(0, 3, 100)
+g = 9.81
+m = 100
+vx = 10
+vy = 10
+dt = 0.01  
+t = 0
+
+x = vx*t
+y = -0.5*g*t*t + vy*t
+line, = plt.plot(x, y)
+           
+plt.show()
 ```
 
 Plus compliqué, avec une fonction et une animation
@@ -164,6 +180,7 @@ for i in range(50):
     t = t + dt
     
 plt.show()
+```
 
 **2. Librairie TK**
 
@@ -176,7 +193,8 @@ Que cela veut-il dire ...
 
 Quand on va sur une adresse http://instagram.com p/ex. en fait le navigateur envoie une requête dans le protocole http, au serveur instagram.com. 
 
-Le protocole est une séquence de mot-clé et d'information 
+Le protocole est une séquence de mot-clé /GET /POST HEADER ... et d'informations spécifiques, du navigateur vers le serveur (requète) et du serveur au navigateur (réponse).
+
 
 ```python
 #librairies http
