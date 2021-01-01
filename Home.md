@@ -13,6 +13,11 @@ impérative = programmation avec une succession d'instructions (if, for, ...), i
 _Structure de pgm python_
 
 ```python
+#importation (si nécessaire) de librairies additionnelles (sympy, numpy, tk ...)
+import nom_librairie as *
+#Déclaration de variables 
+String var_texte
+int var_entier
 
 ```
 
