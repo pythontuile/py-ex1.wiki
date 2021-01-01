@@ -210,16 +210,16 @@ window.mainloop()
 Utilisation du canevas graphique = zone avec de objets graphique (rect. cercle. ligne)
 
 ```python
+# dessin d'une grille sur un canevas
 import tkinter as tk
 
 root = tk.Tk()
 root.title("drawing lines")
 
-# create the drawing canvas
 canvas = tk.Canvas(root, width=450, height=450, bg='white')
 canvas.pack()
 
-# draw horizontal lines
+# lignes horizontales
 x1 = 0
 x2 = 450
 for k in range(0, 500, 10):
@@ -227,7 +227,7 @@ for k in range(0, 500, 10):
     y2 = k
     canvas.create_line(x1, y1, x2, y2)
 
-# draw vertical lines
+# lignes verticales
 y1 = 0
 y2 = 450
 for k in range(0, 500, 10):
