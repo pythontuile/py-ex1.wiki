@@ -180,7 +180,7 @@ for i in range(50):
 plt.show()
 ```
 
-**2. Librairie TK**
+**3. Librairie TK**
 
 ```python
 # import de la librairie, création de la fenêtre
@@ -207,7 +207,21 @@ window.mainloop()
 
 ```
 
-**3. Serveur http**
+Utilisation du canevas graphique = zone avec de objets graphique (rect. cercle. ligne)
+
+```python
+from tkinter import *
+
+#  tkinter event
+root = Tk()
+
+#  Canvas object to display squares
+canvas = Canvas(root, width=800, height=500)
+
+```
+
+
+**4. Serveur http**
 
 Alors, il est possible d'utiliser un programme python comme serveur http.
 
@@ -257,10 +271,10 @@ if __name__ == "__main__":
     print("Server stopped.")
 ``` 
 
-**4. Simulation en python**
+**5. Simulation en python**
 
 
-**5. Calcul symbolique**
+**6. Calcul symbolique**
 
 
 
