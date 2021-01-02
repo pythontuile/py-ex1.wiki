@@ -6,7 +6,7 @@ Python (prononcé en anglais /ˈpaɪ.θɑn/3) est un langage de programmation in
 
 interprété = le programme python se charge de convertir le code python en instructions exécutables à la volée. comme php, javascript, perl, vbs ...
 
-D'autres languages (c, java ...) nécessitent un étape de compilation qui fabrique un exécutable (.exe dans windows p/ex)
+D'autres languages (c, java ...) nécessitent une étape de compilation qui fabrique un exécutable (.exe dans windows p/ex)
 
 impérative = programmation avec une succession d'instructions (if, for, ...), il existe d'autre façon de programmer (fonctionnelle, logique), un majorité de languages (p/ex javascript, c, c++ ...) utilisent ce paradigme
 
