@@ -235,6 +235,13 @@ for k in range(0, 500, 10):
     x2 = k
     canvas.create_line(x1, y1, x2, y2)
 
+def cell_on(x,y):
+    canvas.create_rectangle(x*rect_size, y*rect_size, (x+1)*rect_size, (y+1)*rect_size, fill='red')
+
+cell_on(3,4)
+cell_on(4,4)
+cell_on(2,3)
+
 root.mainloop()
 
 ```
