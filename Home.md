@@ -45,7 +45,7 @@ for i in range(9)
 
 ```
 
-Donc il faut noter que en python, c'est un particularité, les sous-blocs d'exécution sous indiqué avec des tabulateurs.
+Donc il faut noter que en python, c'est une particularité, les sous-blocs d'exécution sous indiqués avec des tabulateurs.
 
 ```
 bloc A
