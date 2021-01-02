@@ -242,6 +242,7 @@ for k in range(0, 500, 10):
     x2 = k
     canvas.create_line(x1, y1, x2, y2)
 
+# affiche un rectangle rouge (red) sur la grille
 def cell_on(x,y):
     canvas.create_rectangle(x*rect_size, y*rect_size, (x+1)*rect_size, (y+1)*rect_size, fill='red')
 
