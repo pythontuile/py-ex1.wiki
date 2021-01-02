@@ -17,11 +17,16 @@ L'environnement IDE de dev. de base s'appelle IDLE on le trouve ici
 _Structure de pgm python_
 
 ```python
-#importation (si nécessaire) de librairies additionnelles (sympy, numpy, tk ...)
+#importation (si nécessaire) de librairies additionnelles
+# (sympy, numpy, tk ...)
+#si la librairie n’est pas dispo, il faut faire en console 
+#python pip install ...
 import nom_librairie as *
 
-#Déclaration de variables (le fameux typage), qui est dynamique c'est le = qqchose qui détermine le type et 
-#on doit caster (int(var), float(var), str(var) pour changer le type... 
+#Déclaration de variables (le fameux typage), qui est dynamique 
+#c'est le = qqchose qui détermine le type et 
+#on doit caster (int(var), float(var), str(var)
+#pour changer le type... 
 var_texte = "texte"
 var_entier = 9
 var_reel =  0.009
@@ -166,7 +171,8 @@ k = 2*np.pi
 w = 2*np.pi
 dt = 0.01  
 
-#pour l'animation on fait i x le dessin du la fonction en variant le paramètre t
+#pour l'animation on fait i x le dessin du la fonction 
+#en variant le paramètre t
 t = 0
 for i in range(50):
     y = np.cos(k*x - w*t)
@@ -195,14 +201,15 @@ frame.pack()
 label1 = tk.Label(master=frame, text="I'm at (0, 0)", bg="red")
 label1.place(x=0, y=0)
 
-#élément bouton avec la fonction appelée reliée au bouton par .bind
+#élément bouton avec la fonction appelée reliée 
+#au bouton par .bind
 def handle_click(event):
     print("The button was clicked!")
 
 button = tk.Button(text="Click me!")
 button.bind("<Button-1>", handle_click)
 
-# à la fin boucle d'événement (mainloop) = un click de souris c'est un événement
+# à la fin - boucle d’attente d'événements (mainloop)
 window.mainloop()
 
 ```
@@ -263,11 +270,13 @@ Le protocole est une séquence de mot-clé /GET /POST HEADER ... et d'informatio
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import time
 
-#adresse et port du serveur (ici - url pour le navigateur : http://localhost:8080)
+#adresse et port du serveur (ici - url pour le navigateur : 
+#http://localhost:8080)
 hostName = "localhost"
 serverPort = 8080
 
-#classe (regroupement de fonctions) du serveur web basée sur BaseHTTPRequestHandler
+#classe (regroupement de fonctions) du serveur web 
+#basée sur BaseHTTPRequestHandler
 class MyServer(BaseHTTPRequestHandler):
     #quand on fait  http://localhost:8080?p=test, répond par une page html affichable dans le navigateur 
     #self = serveur web (moi-même de la classe instanciée) , utf-8 = encodage html, 
