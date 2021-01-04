@@ -262,18 +262,18 @@ def cell_off(x,y):
 #click dans la grille
 def cell_click(event):
     widget = event.widget   
-    # Convert screen coordinates to canvas coordinates
+    # Conversion de coordonnées souris -> canevas
     xc = widget.canvasx(event.x) - rect_size
     yc = widget.canvasx(event.y) - rect_size
     # on calcule l'indice de la cellule à partir de la position de souris xc, yc
-    # et on acticve le carré (cell)
+    # et on active le carré (cell)
     cell_on_off(int(xc/rect_size)+1, int(yc/rect_size)+1)
 
 # liaison click soursi avec la fonction cell_click
 canvas.bind("<Button-1>", cell_click)
 canvas.pack()
 
-# activation de certain carrés au départ  
+# activation de certains carrés au départ  
 cell_on(3,4)
 cell_on(4,4)
 cell_on(2,3)
@@ -285,6 +285,39 @@ root.mainloop()
 
 ```
 
+Animation avec canevas (chute d'un objet..)
+
+```python
+import tkinter as tk
+from array import *
+   
+root = tk.Tk()
+root.title("Chute avec vitesse initiale")
+
+#vitesse horizontale
+vx=30
+#intervale temps pour la simulation
+dt = 1
+#constante g
+g=9.81
+
+# canevas
+canvas = tk.Canvas(root, width=450, height=450, bg='white')
+canvas.pack()
+
+#rectangle qui va bouger
+rect = canvas.create_rectangle(0,0,10,10,fill="red");
+
+#boucle sur t
+for t in range(0,120):
+    # rectangle deplacé selon vitesse horaire 
+   canvas.move(rect, dt*vx, dt*(g*t))
+    # delai d'affichage et réaffichage
+   canvas.after(300)
+   canvas.update()
+
+root.mainloop()
+```
 
 **4. Serveur http**
 
