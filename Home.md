@@ -12,15 +12,17 @@ impérative = programmation avec une succession d'instructions (if, for, ...), i
 
 voir p/ex https://www.w3schools.com/python/
 
-L'environnement IDE de dev. de base s'appelle IDLE on le trouve ici 
+L'environnement IDE de dev. de base s'appelle IDLE on le trouve ici : www.python.org
+
+Remarque : pour python (comme d’autres languages) il faut connaître les notions de base mais surtout savoir chercher des doc et des exemples sur internet, qui se rapprochent du problème qu’on a .... ce n’est pas balisé comme à l’école ;-)
 
 _Structure de pgm python_
 
 ```python
 #importation (si nécessaire) de librairies additionnelles
 # (sympy, numpy, tk ...)
-#si la librairie n’est pas dispo, il faut faire en console 
-#python pip install ...
+# >> si la librairie n’est pas dispo, il faut faire en console 
+# python pip install ...
 import nom_librairie as *
 
 #Déclaration de variables (le fameux typage), qui est dynamique 
