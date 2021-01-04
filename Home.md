@@ -336,21 +336,28 @@ Le protocole est une séquence de mot-clé /GET /POST HEADER ... et d'informatio
 
 ```python
 #librairies http
+
 from http.server import BaseHTTPRequestHandler, HTTPServer
 import time
 
 #adresse et port du serveur (ici - url pour le navigateur : 
 #http://localhost:8080)
+
 hostName = "localhost"
 serverPort = 8080
 
 #classe (regroupement de fonctions) du serveur web 
 #basée sur BaseHTTPRequestHandler
+#cette classe hérite des noms de fonction
+#de BaseHTTPRequestHandler, noms qu’on doit garder...
+
 class MyServer(BaseHTTPRequestHandler):
-    #quand on fait  http://localhost:8080?p=test, 
+
+    #quand on fait  http://local host:8080?p=test, 
     #répond par une page html affichable dans le navigateur 
-    #self = serveur web (moi-même de la classe instanciée) , utf-8 = encodage html, 
+    #self = serveur web (moi-même de la classe instanciée) , utf-8 = encodage html
     #write = print dans la réponse web
+
     def do_GET(self):
         self.send_response(200)
         self.send_header("Content-type", "text/html")
@@ -361,6 +368,7 @@ class MyServer(BaseHTTPRequestHandler):
         self.wfile.write(bytes("</body></html>", "utf-8"))
 
 #Démarrage et arrêt du serveur
+
 if __name__ == "__main__":        
     webServer = HTTPServer((hostName, serverPort), MyServer)
     print("Server started http://%s:%s" % (hostName, serverPort))
