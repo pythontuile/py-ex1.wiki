@@ -15,6 +15,7 @@ voir p/ex https://www.w3schools.com/python/
 L'environnement IDE de dev. de base s'appelle IDLE on le trouve ici : www.python.org
 
 Remarque : pour python (comme d’autres languages) il faut connaître les notions de base mais surtout savoir chercher des doc et des exemples sur internet, qui se rapprochent du problème qu’on a .... ce n’est pas balisé comme à l’école ;-)
+Les librairies p/ex sympy (calcul symbolique et numérique) où tkinter sont plus complexes à comprendre que le language de base mais elles font beaucoup de choses aussi...
 
 _Structure de pgm python_
 
