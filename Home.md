@@ -360,6 +360,7 @@ class MyServer(BaseHTTPRequestHandler):
         self.wfile.write(bytes("<body> Salut mon gars ...", "utf-8"))
         self.wfile.write(bytes("</body></html>", "utf-8"))
 
+#Démarrage et arrêt du serveur
 if __name__ == "__main__":        
     webServer = HTTPServer((hostName, serverPort), MyServer)
     print("Server started http://%s:%s" % (hostName, serverPort))
