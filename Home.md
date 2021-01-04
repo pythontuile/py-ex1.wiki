@@ -237,7 +237,8 @@ canvas = tk.Canvas(root, width=nb*rect_size, height=nb*rect_size, bg='white')
 grid = []
 
 #boucle de création des carrés pour remplir le canevas ->grille
-#en plus on stoque chaque carré dans grid[] (grid[j,i] = carré à la coordonnée j,i)
+#en plus on stocke chaque carré dans grid[]
+#(grid[j,i] = carré à la coordonnée j,i)
 for j in range(nb):
     column = []
     for i in range(nb):
@@ -371,8 +372,6 @@ if __name__ == "__main__":
     webServer.server_close()
     print("Server stopped.")
  
-    webServer.server_close()
-    print("Server stopped.")
 ``` 
 
 **5. Simulation en python**
