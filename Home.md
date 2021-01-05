@@ -323,6 +323,65 @@ for t in range(0,120):
 root.mainloop()
 ```
 
+Tkinter avec  le même graphe matplot inséré
+
+```python
+# plotting the graph in  
+# tkinter window 
+def plot(): 
+
+    g = 9.81
+    vy = int(entry1.get())
+    vx = 10
+    t = np.arange(0, 20, 1)
+    x, y = vx*t,  vy*t - 0.5*g*t*t
+
+
+    # the figure that will contain the plot 
+    fig = Figure(figsize = (5, 5),  dpi = 100) 
+    plt = fig.add_subplot()
+    plt.plot(x, y, label='Courbe balistique')
+    plt.legend()
+    
+    # creating the Tkinter canvas 
+    # containing the Matplotlib figure 
+    canvas = FigureCanvasTkAgg(fig, master = window)   
+    canvas.draw() 
+  
+    # placing the canvas on the Tkinter window 
+    canvas.get_tk_widget().pack() 
+  
+    # creating the Matplotlib toolbar 
+    toolbar = NavigationToolbar2Tk(canvas, window) 
+    toolbar.update() 
+  
+    # placing the toolbar on the Tkinter window 
+    canvas.get_tk_widget().pack(side=BOTTOM) 
+  
+# the main Tkinter window 
+window = Tk() 
+  
+# setting the title  
+window.title('Plotting in Tkinter') 
+  
+# dimensions of the main window 
+window.geometry("500x500") 
+
+# entry
+entry1 = Entry(window)
+entry1.insert(0, "10")
+entry1.pack(side = TOP)
+# button that displays the plot 
+plot_button = Button(master = window,command = plot, height = 2,width = 10, text = "Plot") 
+  
+# place the button  
+# in main window 
+plot_button.pack(side = TOP) 
+  
+# run the gui 
+window.mainloop() 
+```
+
 **4. Serveur http**
 
 Alors, il est possible d'utiliser un programme python comme serveur http.
