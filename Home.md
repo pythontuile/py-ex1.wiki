@@ -447,6 +447,7 @@ if __name__ == "__main__":
 Liens utiles :
 
 https://docs.sympy.org/latest/modules/physics/mechanics/index.html
+https://perso.univ-lyon1.fr/marc.buffat/COURS/MECA_HTML/toupie.html
 
 **6. Calcul symbolique**
 
