@@ -442,15 +442,21 @@ if __name__ == "__main__":
  
 ``` 
 
-**5. Simulation en python**
+**5. Simulation mécanique en python**
 
+Liens utiles :
+
+https://docs.sympy.org/latest/modules/physics/mechanics/index.html
 
 **6. Calcul symbolique**
 
 sympy permet de faire du calcul symbolique : 
 simplification, factorisation, dérivée, intégrales, séries ...
 
-lien interressant : https://perso.univ-lyon1.fr/marc.buffat/2018/CS_CalculSymbolique/index.html
+lien utiles : 
+
+https://perso.univ-lyon1.fr/marc.buffat/2018/CS_CalculSymbolique/index.html
+https://docs.sympy.org/latest/index.html
 
 ```python
 import sympy as sy
