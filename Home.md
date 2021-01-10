@@ -447,8 +447,39 @@ if __name__ == "__main__":
 
 **6. Calcul symbolique**
 
+sympy permet de faire du calcul symbolique : 
+simplification, factorisation, dérivée, intégrales, séries ...
 
+lien interressant : https://perso.univ-lyon1.fr/marc.buffat/2018/CS_CalculSymbolique/index.html
 
+```python
+import sympy as sy
+
+expr=(1+x)**3;
+a=expr.expand()
+sy.pprint(a)
+
+a=(x + x**2)/(x*sy.sin(y)**2 + x*sy.cos(y)**2)
+sy.pprint(a)
+a.simplify()
+
+sy.integrate(sy.sin(x**2),x)
+
+sy.limit(sy.sin(x)/x,x,0)
+
+# taylor
+exp.series(x,val,n) 
+
+# pendule double
+m,g,l=sy.symbols('m,g,l')
+theta1,theta2=sy.symbols('theta1,theta2')
+dtheta1=theta1(t).diff(t)
+dtheta2=theta2(t).diff(t)
+Ec=m*l**2/6*(4*dtheta1**2+dtheta2**2+3*dtheta1*dtheta2*sy.cos(theta1(t)-theta2(t)))
+print("énergie cinétique E:")
+Ec
+
+```
 
 
 
