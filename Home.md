@@ -499,7 +499,7 @@ Une bonne introduction ici :
 https://www.w3schools.com/js/default.asp
 
 
-```
+```javascript
 <html>
 <body>
 
