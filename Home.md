@@ -490,6 +490,85 @@ Ec
 
 ```
 
+## Javascript
+
+Javascript est utilisé dans les page web.
+
+Une bonne introduction ici :
+
+https://www.w3schools.com/js/default.asp
 
 
+```
+<html>
+<body>
+
+<h2>Balistique</h2>
+
+
+<input id="angle" value="1">
+
+<button onclick="restart()">Recommencer</button>
+
+<p>
+
+<canvas style="border:1px solid blue;" id="canvas"></canvas>
+
+<div style="width:60px;width:100px;" id="out"></div>
+
+<script>
+var c = document.getElementById("canvas");
+var ctx = c.getContext("2d");
+
+c.width = 450;
+c.height = 300;
+
+var x = 0;
+var y = 0;
+var v= 70;
+
+var a = 1;
+var g = 9.81;
+var dt =0.5;
+var t  =0;
+
+
+function restart(a) {
+ a=document.getElementById("angle").value;
+ var myInterval = setInterval(draw,50);
+}
+
+
+// fonctions paramétriques du mouvement
+
+function xt(t) {
+  return  Math.floor(v*Math.cos(a)*t);
+}
+
+function yt(t) {
+  return c.height - Math.floor(v*Math.sin(a)*t - g*t*t/2);
+}
+
+// dessin de la courbe
+
+function draw() {
+ var tdt = 1*t + 1*dt;
+ x=xt(tdt) ;
+ y=yt(tdt) ;
+ document.getElementById("out").innerHTML+="<pre>t = "+t+"s : "+x+","+y+"</pre>";
+ ctx.beginPath();
+ ctx.moveTo(xt(t),yt(t));
+ ctx.lineTo(xt(tdt),yt(tdt));
+ ctx.stroke();
+// stoppe si limite
+ if (yt(tdt)<0) {clearInterval(myInterval);}
+ t+=dt;
+}
+
+var myInterval = setInterval(draw(),50);
+</script>
+
+</body>
+</html>
+```
 
