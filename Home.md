@@ -499,6 +499,8 @@ Une bonne introduction ici :
 https://www.w3schools.com/js/default.asp
 
 
+Exemple avec canvas pour une courbe balistique...
+
 ```javascript
 <html>
 <body>
